@@ -53,12 +53,12 @@ IN4533-BTKiemTra-Ch02-0024418359/
    ```
 
 Ảnh chụp kết nối thành công và kết quả truy vấn:
-- <img width="1918" height="997" alt="01-db-connection" src="https://github.com/user-attachments/assets/e970675f-ac05-4b05-94ae-e171387d4df8" />
- (Kết nối thành công trong pgAdmin 4)
-- <img width="1918" height="1006" alt="02-queries-truoc" src="https://github.com/user-attachments/assets/45772ad7-fc1a-482c-98ff-719285b3dc86" />
- (Kết quả 3 câu truy vấn trước khi gọi API)
-- <img width="1918" height="1006" alt="07-queries-sau" src="https://github.com/user-attachments/assets/4e232c58-33b4-4a53-9280-886641b9ab2a" />
- (Kết quả 3 câu truy vấn sau khi gọi API kiểm thử)
+<img width="1918" height="997" alt="01-db-connection" src="https://github.com/user-attachments/assets/e970675f-ac05-4b05-94ae-e171387d4df8" />
+- Kết nối thành công trong pgAdmin 4
+<img width="1918" height="1006" alt="02-queries-truoc" src="https://github.com/user-attachments/assets/45772ad7-fc1a-482c-98ff-719285b3dc86" />
+- Kết quả 3 câu truy vấn trước khi gọi API
+<img width="1918" height="1006" alt="07-queries-sau" src="https://github.com/user-attachments/assets/4e232c58-33b4-4a53-9280-886641b9ab2a" />
+- Kết quả 3 câu truy vấn sau khi gọi API kiểm thử
 
 
 ---
@@ -82,7 +82,11 @@ Xem chi tiết các câu lệnh `curl` tại [`docs/requests.md`](docs/requests.
 Xem chi tiết thiết kế endpoint tại [`docs/api.md`](docs/api.md).
 
 Ảnh chụp kết quả gọi thử API:
-- `docs/images/03-api-get-200.png` (GET 200 OK)
-- `docs/images/04-api-post-201.png` (POST 201 Created)
-- `docs/images/05-api-post-409.png` (POST 409 Conflict Problem Details)
-- `docs/images/06-api-patch-200.png` (PATCH 200 OK)
+<img width="1918" height="1009" alt="03-api-get-200" src="https://github.com/user-attachments/assets/a342b47d-0d82-439b-9510-ddb2e804cf78" />
+- GET – 200 OK: Lấy danh sách đăng ký khóa học.
+<img width="1918" height="1003" alt="04-api-post-201" src="https://github.com/user-attachments/assets/b86a745e-756e-4275-b26f-ea6a73bdadc3" />
+- POST – 201 Created: Tạo đăng ký khóa học thành công.
+<img width="1915" height="1008" alt="05-api-post-409" src="https://github.com/user-attachments/assets/af693778-cd86-4ef5-ba8d-94e37e50dc54" />
+- POST – 409 Conflict: Đăng ký trùng và trả về lỗi xung đột.
+<img width="1918" height="1000" alt="06-api-patch-200" src="https://github.com/user-attachments/assets/4cf577a5-68a0-4669-8d29-135451f0f96f" />
+- ATCH – 200 OK: Cập nhật trạng thái đăng ký thành công.
