@@ -52,10 +52,14 @@ IN4533-BTKiemTra-Ch02-0024418359/
    docker exec -i eduhub-postgres psql -U postgres -d eduhub -f /tmp/sql/03-queries.sql
    ```
 
-Ảnh chụp kết nối thành công và kết quả truy vấn lưu tại:
-- `docs/images/01-db-connection.png` (Kết nối thành công trong pgAdmin 4)
-- `docs/images/02-queries-truoc.png` (Kết quả 3 câu truy vấn trước khi gọi API)
-- `docs/images/07-queries-sau.png` (Kết quả 3 câu truy vấn sau khi gọi API kiểm thử)
+Ảnh chụp kết nối thành công và kết quả truy vấn:
+- <img width="1918" height="997" alt="01-db-connection" src="https://github.com/user-attachments/assets/e970675f-ac05-4b05-94ae-e171387d4df8" />
+ (Kết nối thành công trong pgAdmin 4)
+- <img width="1918" height="1006" alt="02-queries-truoc" src="https://github.com/user-attachments/assets/45772ad7-fc1a-482c-98ff-719285b3dc86" />
+ (Kết quả 3 câu truy vấn trước khi gọi API)
+- <img width="1918" height="1006" alt="07-queries-sau" src="https://github.com/user-attachments/assets/4e232c58-33b4-4a53-9280-886641b9ab2a" />
+ (Kết quả 3 câu truy vấn sau khi gọi API kiểm thử)
+
 
 ---
 
